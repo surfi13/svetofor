@@ -48,7 +48,7 @@ public class MainActivity extends AppCompatActivity {
                         .getColor(MainActivity.this, R.color.yellow));
                 redButton.setBackgroundColor(ContextCompat
                         .getColor(MainActivity.this, R.color.d));
-                redButton.setBackgroundColor(ContextCompat
+                greenButton.setBackgroundColor(ContextCompat
                         .getColor(MainActivity.this, R.color.d));
 
             }
